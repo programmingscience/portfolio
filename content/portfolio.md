@@ -24,7 +24,7 @@
 
 | Compétence (réf. + intitulé) | La preuve (quoi, quand, sous quelle forme) | Ce que j'ai décidé (un choix, et pourquoi) | Écrit, audio, images, etc. (où la retrouver, ou perdue) | 
 |---|---|---|---|
-| ELEMSCIEECON-3 | examen écrit |  | résultat examen |
+| ELEMSCIEECON-3 | examen écrit | -- | résultat examen |
 | DROIENVI-3  | travail personnel | choix de la jurisprudence pour mon travail | document de mon travail sur mon ordinateur |
 |  ECOLVEGE-3 | examen écrit | approfondir ce sujet au-delà des connaissances demandées | résultat examen |
 |  camp en botanique alpine | examen écrit et oral | m'inscrire à ce camp et m'orienter dans ce domaine | résultat examen |
